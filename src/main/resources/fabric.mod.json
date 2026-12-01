@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pixydeathbody",
+  "version": "${version}",
+  "name": "PIXY Death Body",
+  "description": "Leaves a blocky body wearing the player's own skin where they died.",
+  "authors": ["PIXY"],
+  "license": "MIT",
+  "icon": "assets/pixydeathbody/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.pixy.deathbody.client.PixyDeathBodyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
